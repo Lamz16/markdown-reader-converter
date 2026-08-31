@@ -1,0 +1,6 @@
+{
+  "name": "Markdown Reader & Converter",
+  "description": "Aplikasi penampil Markdown modern dengan antarmuka bersih, mode gelap/terang, dan converter ekspor cepat ke DOCS (.docx) dan PDF dengan format maksimal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
